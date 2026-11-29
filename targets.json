@@ -7,11 +7,6 @@
       "expect": "\"ok\""
     },
     {
-      "name": "tms",
-      "url": "https://tms.smidge.page/health.json",
-      "expect": "\"ok\""
-    },
-    {
       "name": "LeaseParser",
       "url": "https://leaseparser.com/"
     },

@@ -6,12 +6,6 @@
       "up": true,
       "since": "2026-10-12T15:05:11.198Z"
     },
-    "https://tms.smidge.page/health.json": {
-      "name": "tms",
-      "expect": "\"ok\"",
-      "up": true,
-      "since": "2026-10-12T15:05:11.198Z"
-    },
     "https://leaseparser.com/": {
       "name": "LeaseParser",
       "up": true,
