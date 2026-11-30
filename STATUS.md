@@ -11,7 +11,6 @@ Checked every 5 minutes from GitHub Actions (outside Cloudflare). Updated when s
 | 🟢 Up | [smidge.page (hub)](https://smidge.page/) | 2026-10-12 15:05 UTC |
 | 🟢 Up | [Study Guide](https://studyguide.smidge.page/) | 2026-11-12 04:09 UTC |
 | 🟢 Up | [Taleworthy](https://taleworthy.app/) | 2026-10-12 15:11 UTC |
-| 🟢 Up | [tms](https://tms.smidge.page/) | 2026-10-12 15:05 UTC |
 | 🟢 Up | [Top Links](https://toplinks.smidge.page/) | 2026-10-12 15:05 UTC |
 | 🟢 Up | [Uptown Property Management](https://rentwithuptown.com/) | 2026-10-12 15:11 UTC |
 | 🟢 Up | [Vocab Quiz](https://vocabquiz.smidge.page/) | 2026-10-20 05:11 UTC |
