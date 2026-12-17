@@ -74,7 +74,13 @@
       "expect": "\"ok\"",
       "up": true,
       "since": "2026-12-01T02:46:53.364Z"
+    },
+    "https://isitspam.smidge.page/health.json": {
+      "name": "Is It Spam?",
+      "expect": "\"ok\"",
+      "up": true,
+      "since": "2026-12-17T01:01:01.582Z"
     }
   },
-  "heartbeat": "2026-12-16"
+  "heartbeat": "2026-12-17"
 }
