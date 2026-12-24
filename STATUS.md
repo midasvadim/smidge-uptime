@@ -4,6 +4,7 @@ Checked every 5 minutes from GitHub Actions (outside Cloudflare). Updated when s
 
 | State | Site | Since |
 | --- | --- | --- |
+| 🟢 Up | [Certifications](https://certifications.smidge.page/) | 2026-12-24 00:46 UTC |
 | 🟢 Up | [Counting Eternity](https://countingeternity.smidge.page/) | 2026-10-12 15:05 UTC |
 | 🟢 Up | [How Election Systems Pick a Winner](https://electionsystems.smidge.page/) | 2026-10-12 15:05 UTC |
 | 🟢 Up | [Is It Spam?](https://isitspam.smidge.page/) | 2026-12-17 01:01 UTC |

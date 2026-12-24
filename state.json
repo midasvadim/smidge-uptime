@@ -80,7 +80,13 @@
       "expect": "\"ok\"",
       "up": true,
       "since": "2026-12-17T01:01:01.582Z"
+    },
+    "https://certifications.smidge.page/health.json": {
+      "name": "Certifications",
+      "expect": "\"ok\"",
+      "up": true,
+      "since": "2026-12-24T00:46:35.809Z"
     }
   },
-  "heartbeat": "2026-12-23"
+  "heartbeat": "2026-12-24"
 }
